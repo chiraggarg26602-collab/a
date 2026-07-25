@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Space+Grotesk:wght@400;500;600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-serif: "Special Elite", "Courier New", Courier, monospace;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+  
+  --color-vintage-cream: #fdfbf7;
+  --color-vintage-sand: #e8e4db;
+  --color-vintage-dark: #3e2723;
+  --color-vintage-teal: #2d5a5e;
+  --color-vintage-mustard: #e5a933;
+  --color-vintage-coral: #d96b52;
+  --color-vintage-paper: #fdfbf7;
+}
+
+/* Custom continuous background style and stamp rotation utilities if needed */
+.vintage-grid {
+  background-image: radial-gradient(rgba(44, 36, 33, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.vintage-map-line {
+  stroke-dasharray: 8, 6;
+  animation: dash 30s linear infinite;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
+
+/* Handdrawn border styling */
+.handdrawn-border {
+  border-style: solid;
+  border-width: 2px;
+  border-image: fill 0;
+}
+
+/* Custom scrollbars for clean retro feeling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-vintage-sand);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-vintage-teal);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-vintage-coral);
+}
+
